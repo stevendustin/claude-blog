@@ -402,3 +402,12 @@ Built by **[Agrici Daniel](https://agricidaniel.com/about)**, AI Workflow Archit
   <a href="https://www.skool.com/ai-marketing-hub"><img src="assets/readme/btn-hub.svg" width="210" height="44" alt="AI Marketing Hub, the free community on Skool" /></a>
   <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="assets/readme/btn-pro.svg" width="155" height="44" alt="AI Marketing Hub Pro community" /></a>
 </p>
+
+
+## 🙏 Acknowledgements
+Thanks to these awesome open-source projects:
+- https://github.com/xxx/xxx
+- https://github.com/xxx/xxx
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
